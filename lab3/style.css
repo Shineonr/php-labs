@@ -1,0 +1,31 @@
+.form-container {
+    display: flex;
+    justify-content: center; 
+ 
+}
+
+.main-form {
+    width: auto; 
+    border: 1px solid #ccc;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    background: #fff;
+}
+.select-row{
+    display: flex;
+    flex-direction: row;
+    gap:10px;
+    justify-content: space-between;
+}
+.final_input {
+    width: 100%;
+    padding: 8px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background: #f8f8f8;
+    margin-top: 15px; /* Отступ сверху */
+    text-align: center; /* Текст в центре */
+}
+
+

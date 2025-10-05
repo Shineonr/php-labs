@@ -1,0 +1,24 @@
+.auth-buttons {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 10px;
+}
+
+.auth-buttons .button {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-left: 10px;
+    font-weight: bold;
+}
+
+.auth-buttons .button:hover {
+    background-color: #0056b3;
+}
+
+.auth-buttons span {
+    font-size: 16px;
+    margin-right: 20px;
+}

@@ -1,0 +1,121 @@
+/* Стиль для кнопок входа и регистрации */
+.auth-buttons {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 10px;
+}
+
+.auth-buttons .button {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-left: 10px;
+    font-weight: bold;
+}
+
+.auth-buttons .button:hover {
+    background-color: #0056b3;
+}
+
+.auth-buttons span {
+    font-size: 16px;
+    margin-right: 20px;
+}
+/* Общие стили для форм */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+form input,
+form select,
+form button {
+    margin: 10px 0;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+form input[type="password"],
+form input[type="email"] {
+    width: 100%;
+}
+
+form select {
+    width: 100%;
+}
+
+form button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+form button:hover {
+    background-color: #0056b3;
+}
+
+button[type="button"] {
+    background-color: #6c757d;
+    color: white;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+button[type="button"]:hover {
+    background-color: #5a6268;
+}
+
+/* Сообщения об ошибках */
+input:invalid {
+    border-color: #e74c3c;
+}
+
+input:valid {
+    border-color: #2ecc71;
+}
+
+form .error-message {
+    color: #e74c3c;
+    font-size: 14px;
+}
+.header_nav { z-index: 0}
+.headerreg{
+    text-align: center;
+}
+.delete-button {
+    background: none;
+    border: none;
+    color: #00aaff;
+    cursor: pointer;
+    padding: 4px 8px;
+    text-align: left;
+    display: inline-block;
+    margin-left: 0;
+}
+
+.delete-button:hover {
+    text-decoration: none;
+    color: #00aaff;
+}
+
+.delete-form {
+    background: none;
+    padding: 0;
+    margin: 0;
+}
+
+.active{
+    margin-bottom: 20px;
+}

@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Cinema>
+    <Theater name="Кинотеатр 1">
+        <Movie>
+            <Code>101</Code>
+            <Title>Фильм 1</Title>
+            <ReleaseYear>2020</ReleaseYear>
+            
+            
+            
+            
+            
+            
+            
+            
+            <Rental>
+                <RentalPeriod>
+                    <StartDate>2025-01-01</StartDate>
+                    <EndDate>2025-03-30</EndDate>
+                </RentalPeriod>
+                
+                
+                
+                
+            <Hall><Number>1</Number></Hall><Hall><Number>2</Number></Hall><Session><Time>12:00</Time></Session><Session><Time>18:00</Time></Session></Rental>
+        <Genre><Code>201</Code><Name>Комедия</Name></Genre><Genre><Code>202</Code><Name>Драма</Name></Genre><Director><Code>301</Code><FullName>Иванов И.И.</FullName></Director><Director><Code>302</Code><FullName>Петров П.П.</FullName></Director><Screenwriter><Code>401</Code><FullName>Сидоров С.С.</FullName></Screenwriter><Screenwriter><Code>402</Code><FullName>Козлов К.К.</FullName></Screenwriter><Actor><Code>501</Code><FullName>Васильев В.В.</FullName></Actor><Actor><Code>502</Code><FullName>Николаев Н.Н.</FullName></Actor></Movie>
+        <Movie>
+            <Code>102</Code>
+            <Title>Фильм 2</Title>
+            <ReleaseYear>2021</ReleaseYear>
+            <Genre>
+                <Code>203</Code>
+                <Name>Боевик</Name>
+            </Genre>
+            <Director>
+                <Code>303</Code>
+                <FullName>Григорьев Г.Г.</FullName>
+            </Director>
+            <Screenwriter>
+                <Code>403</Code>
+                <FullName>Лебедев Л.Л.</FullName>
+            </Screenwriter>
+            <Actor>
+                <Code>503</Code>
+                <FullName>Шевченко Ш.Ш.</FullName>
+            </Actor>
+            <Actor>
+                <Code>504</Code>
+                <FullName>Иванова И.И.</FullName>
+            </Actor>
+            <Rental>
+                <RentalPeriod>
+                    <StartDate>2025-01-01</StartDate>
+                    <EndDate>2025-03-01</EndDate>
+                </RentalPeriod>
+                <Hall>
+                    <Number>1</Number>
+                </Hall>
+                <Hall>
+                    <Number>2</Number>
+                </Hall>
+                <Session>
+                    <Time>12:00</Time>
+                </Session>
+                <Session>
+                    <Time>18:00</Time>
+                </Session>
+            </Rental>
+        </Movie>
+    <Movie>
+        <Code>107</Code>
+        <Title>n</Title>    
+        <ReleaseYear>2000</ReleaseYear>
+        <Rental>
+            <RentalPeriod>
+                <StartDate>2000-01-10</StartDate>
+                <EndDate>2000-01-11</EndDate>
+            </RentalPeriod>
+            <Hall>
+                <Number>8</Number>
+            </Hall>
+            <Session>
+                <Time>11:00</Time>
+            </Session>
+        </Rental>
+        <Genre>
+            <Code>1748</Code>
+            <Name>j</Name>
+        </Genre>
+        <Director>
+            <Code>5983</Code>
+            <FullName>j</FullName>
+        </Director>
+        <Screenwriter><Code>739</Code><FullName>h</FullName></Screenwriter><Actor><Code>2370</Code><FullName>j</FullName></Actor></Movie></Theater>
+    <Theater name="Кинотеатр 2">
+        <Movie>
+            <Code>103</Code>
+            <Title>Фильм 3</Title>
+            <ReleaseYear>2022</ReleaseYear>
+            <Genre>
+                <Code>204</Code>
+                <Name>Фантастика</Name>
+            </Genre>
+            <Director>
+                <Code>304</Code>
+                <FullName>Федоров Ф.Ф.</FullName>
+            </Director>
+            <Screenwriter>
+                <Code>404</Code>
+                <FullName>Смирнов С.С.</FullName>
+            </Screenwriter>
+            <Actor>
+                <Code>505</Code>
+                <FullName>Тимофеев Т.Т.</FullName>
+            </Actor>
+            <Actor>
+                <Code>506</Code>
+                <FullName>Романова Р.Р.</FullName>
+            </Actor>
+            <Rental>
+                <RentalPeriod>
+                    <StartDate>2025-02-01</StartDate>
+                    <EndDate>2025-04-01</EndDate>
+                </RentalPeriod>
+                <Hall>
+                    <Number>3</Number>
+                </Hall>
+                <Hall>
+                    <Number>4</Number>
+                </Hall>
+                <Session>
+                    <Time>14:00</Time>
+                </Session>
+                <Session>
+                    <Time>20:00</Time>
+                </Session>
+            </Rental>
+        </Movie>
+        <Movie>
+            <Code>104</Code>
+            <Title>Фильм 4</Title>
+            <ReleaseYear>2023</ReleaseYear>
+            <Genre>
+                <Code>205</Code>
+                <Name>Триллер</Name>
+            </Genre>
+            <Director>
+                <Code>305</Code>
+                <FullName>Чекалов Ч.Ч.</FullName>
+            </Director>
+            <Screenwriter>
+                <Code>405</Code>
+                <FullName>Борисова Б.Б.</FullName>
+            </Screenwriter>
+            <Actor>
+                <Code>507</Code>
+                <FullName>Григорьев Г.Г.</FullName>
+            </Actor>
+            <Actor>
+                <Code>508</Code>
+                <FullName>Егорова Е.Е.</FullName>
+            </Actor>
+            <Rental>
+                <RentalPeriod>
+                    <StartDate>2025-02-01</StartDate>
+                    <EndDate>2025-04-01</EndDate>
+                </RentalPeriod>
+                <Hall>
+                    <Number>3</Number>
+                </Hall>
+                <Hall>
+                    <Number>4</Number>
+                </Hall>
+                <Session>
+                    <Time>14:00</Time>
+                </Session>
+                <Session>
+                    <Time>20:00</Time>
+                </Session>
+            </Rental>
+        </Movie>
+    </Theater>
+    <Theater name="Кинотеатр 3">
+        <Movie>
+            <Code>105</Code>
+            <Title>Фильм 5</Title>
+            <ReleaseYear>2019</ReleaseYear>
+            <Genre>
+                <Code>206</Code>
+                <Name>Ужасы</Name>
+            </Genre>
+            <Director>
+                <Code>306</Code>
+                <FullName>Макаров М.М.</FullName>
+            </Director>
+            <Screenwriter>
+                <Code>406</Code>
+                <FullName>Рябов Р.Р.</FullName>
+            </Screenwriter>
+            <Actor>
+                <Code>509</Code>
+                <FullName>Тарасова Т.Т.</FullName>
+            </Actor>
+            <Actor>
+                <Code>510</Code>
+                <FullName>Петрова П.П.</FullName>
+            </Actor>
+            <Rental>
+                <RentalPeriod>
+                    <StartDate>2025-03-01</StartDate>
+                    <EndDate>2025-05-01</EndDate>
+                </RentalPeriod>
+                <Hall>
+                    <Number>5</Number>
+                </Hall>
+                <Hall>
+                    <Number>6</Number>
+                </Hall>
+                <Session>
+                    <Time>16:00</Time>
+                </Session>
+                <Session>
+                    <Time>22:00</Time>
+                </Session>
+            </Rental>
+        </Movie>
+        <Movie>
+            <Code>106</Code>
+            <Title>Фильм 6</Title>
+            <ReleaseYear>2018</ReleaseYear>
+            <Genre>
+                <Code>207</Code>
+                <Name>Мелодрама</Name>
+            </Genre>
+            <Director>
+                <Code>307</Code>
+                <FullName>Орлов О.О.</FullName>
+            </Director>
+            <Screenwriter>
+                <Code>407</Code>
+                <FullName>Кузнецова К.К.</FullName>
+            </Screenwriter>
+            <Actor>
+                <Code>511</Code>
+                <FullName>Ковалев К.К.</FullName>
+            </Actor>
+            <Actor>
+                <Code>512</Code>
+                <FullName>Головина Г.Г.</FullName>
+            </Actor>
+            <Rental>
+                <RentalPeriod>
+                    <StartDate>2025-03-01</StartDate>
+                    <EndDate>2025-05-01</EndDate>
+                </RentalPeriod>
+                <Hall>
+                    <Number>5</Number>
+                </Hall>
+                <Hall>
+                    <Number>6</Number>
+                </Hall>
+                <Session>
+                    <Time>16:00</Time>
+                </Session>
+                <Session>
+                    <Time>22:00</Time>
+                </Session>
+            </Rental>
+        </Movie>
+    </Theater>
+</Cinema>
